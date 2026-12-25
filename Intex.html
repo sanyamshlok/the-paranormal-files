@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="The Paranormal Files by Sanyam Shlok — stories, investigations, and podcasts exploring the unexplained.">
+<title>The Paranormal Files | By Sanyam Shlok</title>
+<style>
+:root{--bg:#080808;--panel:#111;--red:#c51d2b;--red2:#7d101a;--text:#f3f0ed;--muted:#aaa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#080808ed;border-bottom:1px solid #292020;backdrop-filter:blur(12px)}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:2px;font-size:15px}.brand span{color:var(--red)}
+nav{display:flex;gap:22px;align-items:center}nav a{font-size:13px;color:#ddd}nav a:hover{color:#ff5964}.menu{display:none;background:none;border:1px solid #555;color:white;padding:8px 12px}
+.hero{min-height:650px;display:grid;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,#080808 4%,#080808d9 48%,#08080855),linear-gradient(0deg,#080808 0%,transparent 45%),url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 78% 40%,transparent 0%,#08080855 70%);pointer-events:none}
+.hero-content{position:relative;z-index:1;padding:90px 0;max-width:720px}.eyebrow{color:#ff6670;letter-spacing:4px;text-transform:uppercase;font-size:12px;font-weight:bold}
+h1{font-size:clamp(42px,8vw,86px);line-height:.98;letter-spacing:-3px;margin:18px 0;text-transform:uppercase}h1 span{color:var(--red)}
+.lead{color:#d0cbc8;max-width:590px;font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:13px 20px;background:var(--red);border:1px solid var(--red);font-weight:bold;font-size:13px;letter-spacing:1px;text-transform:uppercase;cursor:pointer}.btn.secondary{background:transparent;border-color:#777}.btn:hover{background:#ed2636;border-color:#ed2636}
+section{padding:82px 0}.section-tag{color:#f05a64;letter-spacing:3px;text-transform:uppercase;font-size:11px;font-weight:bold}
+h2{font-size:clamp(28px,4vw,44px);line-height:1.1;margin:10px 0 16px;text-transform:uppercase}.intro{max-width:650px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.card{background:var(--panel);border:1px solid #282323;overflow:hidden;transition:.25s}.card:hover{transform:translateY(-5px);border-color:#8f2029}.card-img{height:190px;background-size:cover;background-position:center;filter:brightness(.72)}.card-body{padding:22px}.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;color:#aaa;font-size:14px}.tag{display:inline-block;color:#ff6872;font-size:10px;letter-spacing:2px;text-transform:uppercase;margin-bottom:9px}
+.about{background:#101010;border-top:1px solid #211d1d;border-bottom:1px solid #211d1d}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.quote{border-left:3px solid var(--red);padding:22px 25px;background:#151111;font-size:21px;font-weight:bold}.creator-photo{width:100%;max-width:390px;aspect-ratio:4/5;object-fit:cover;display:block;margin:0 auto;border:1px solid #5b252b;box-shadow:0 18px 55px #000;border-radius:4px}.about-visual{position:relative;padding:14px;background:linear-gradient(135deg,#4b1119,#111 55%);border:1px solid #4b2227}.about-visual:after{content:'THE INVESTIGATOR';position:absolute;bottom:25px;left:25px;background:#090909dd;padding:8px 12px;color:#ff6973;font-size:10px;letter-spacing:3px}
+.feature{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid #292323}.number{color:var(--red);font-weight:900;font-size:23px}.feature p{margin:3px 0 0;color:#aaa;font-size:14px}
+.podcast{background:linear-gradient(110deg,#18090b,#0a0a0a 65%);border:1px solid #4a171d;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:25px;margin-top:30px}
+.contact{text-align:center;background:#101010}.contact .intro{margin:0 auto 25px}
+footer{padding:28px 0;border-top:1px solid #292323;color:#888;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.note{font-size:12px;color:#888;margin-top:18px}
+@media(max-width:760px){nav{display:none;position:absolute;top:72px;left:0;right:0;background:#090909;padding:18px 4%;flex-direction:column;align-items:flex-start;border-bottom:1px solid #333}nav.open{display:flex}.menu{display:block}.hero{min-height:590px;background-position:60% center}.grid{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}.podcast{display:block}.podcast .btn{margin-top:18px}section{padding:62px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">THE <span>PARANORMAL</span> FILES</a>
+  <button class="menu" id="menuBtn" aria-label="Open navigation">MENU ☰</button>
+  <nav id="nav"><a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#investigations">INVESTIGATIONS</a><a href="#stories">STORIES</a><a href="#podcast">PODCAST</a><a href="#contact">CONTACT</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-content">
+  <div class="eyebrow">Uncover the unexplained · सच की तलाश</div>
+  <h1>The Paranormal<br><span>Files</span></h1>
+  <p class="lead">By Sanyam Shlok — यहां हम डर को नहीं, सच को खोजते हैं। We explore mysterious stories, examine evidence, and ask the questions others leave unanswered.</p>
+  <div class="actions"><a class="btn" href="#investigations">Explore the files</a><a class="btn secondary" href="#about">Meet the creator</a></div>
+</div></section>
+
+<section id="about"><div class="wrap about-grid">
+  <div><div class="section-tag">The person behind the files</div><h2>About the creator</h2>
+    <p class="intro">नमस्कार! मैं हूँ Sanyam Shlok. The Paranormal Files एक ऐसा platform है जहाँ unexplained घटनाओं, रहस्यमयी जगहों और चर्चित कहानियों को curiosity और critical thinking के साथ explore किया जाता है।</p>
+    <p class="intro">Our goal is not to make claims without evidence. We separate documented facts, eyewitness accounts, legends, and possible explanations.</p>
+  </div>
+  <div class="quote">“Hello everyone, welcome to The Paranormal Files with Sanyam Shlok — यहां हम डर को नहीं सच को खोजते हैं, क्योंकि जानोगे नहीं तुम मानोगे नहीं।”</div>
+</div></section>
+
+<section id="investigations"><div class="wrap">
+  <div class="section-tag">Case archive</div><h2>Featured investigations</h2>
+  <p class="intro">Explore mysterious locations and unusual reports. Each feature should clearly distinguish verified information from folklore and speculation.</p>
+  <div class="grid">
+    <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><span class="tag">Case file · 001</span><h3>Roopkund Lake</h3><p>A high-altitude lake known for a remarkable archaeological mystery in the Himalayas.</p></div></article>
+    <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><span class="tag">Case file · 002</span><h3>Lambi Dehar Mines</h3><p>Examining the stories, local accounts, and history associated with this location.</p></div></article>
+    <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><span class="tag">Case file · 003</span><h3>More mysteries soon</h3><p>New case files and research-led stories will be added here.</p></div></article>
+  </div>
+</div></section>
+
+<section class="about" id="stories"><div class="wrap">
+  <div class="section-tag">Stories & research</div><h2>Enter the unknown</h2>
+  <p class="intro">हर कहानी के पीछे एक सवाल होता है। Read or watch our upcoming features, with sources and context wherever available.</p>
+  <div class="feature"><div class="number">01</div><div><strong>Real events, carefully presented</strong><p>Documented events and reported experiences, without presenting rumours as proven facts.</p></div></div>
+  <div class="feature"><div class="number">02</div><div><strong>Legends and local accounts</strong><p>Understand how mysterious stories develop and why people remember them.</p></div></div>
+  <div class="feature"><div class="number">03</div><div><strong>Evidence and explanations</strong><p>Consider historical, environmental, and scientific perspectives alongside claims.</p></div></div>
+</div></section>
+
+<section id="podcast"><div class="wrap">
+  <div class="section-tag">Listen closely</div><h2>Podcast room</h2>
+  <p class="intro">Long-form audio stories, case discussions, and episodes from The Paranormal Files.</p>
+  <div class="podcast"><div><span class="tag">Audio episodes · Coming soon</span><h3 style="margin:4px 0">The Paranormal Files Podcast</h3><p style="margin:0;color:#aaa">Your next late-night listen starts here.</p></div><a class="btn secondary" href="#contact">Episode updates</a></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="section-tag">Get in touch</div><h2>Have a story to share?</h2>
+  <p class="intro">Have a question, a documented story, or an idea for a future episode? Reach out through your preferred social platform.</p>
+  <a class="btn" href="mailto:contact@example.com?subject=The%20Paranormal%20Files">Email the creator</a>
+  <p class="note">Before publishing, replace this sample email with your real contact address and add your official social links.</p>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> The Paranormal Files by Sanyam Shlok</span><span>Curiosity with critical thinking · जिज्ञासा, तथ्यों के साथ</span></div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
